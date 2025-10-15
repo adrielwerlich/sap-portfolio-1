@@ -1,0 +1,68 @@
+{
+    "_version": "1.60.0",
+    "sap.app": {
+        "id": "sap.portfolio.frontend",
+        "type": "application",
+        "i18n": "i18n/i18n.properties",
+        "applicationVersion": {
+            "version": "1.0.0"
+        },
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}",
+        "dataSources": {
+            "i18n": {
+                "type": "JSON",
+                "uri": "i18n/"
+            }
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "",
+            "favIcon": "",
+            "phone": "",
+            "phone@2": "",
+            "tablet": "",
+            "tablet@2": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "flexEnabled": false,
+        "dependencies": {
+            "minUI5Version": "1.120.0",
+            "libs": {
+                "sap.m": {},
+                "sap.f": {},
+                "sap.ui.core": {}
+            }
+        },
+        "models": {
+            "i18n": {
+                "dataSource": "i18n",
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "sap.portfolio.frontend.i18n.i18n"
+                }
+            }
+        },
+        "rootView": {
+            "viewName": "sap.portfolio.frontend.view.Main",
+            "type": "XML",
+            "async": true,
+            "id": "Main"
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        }
+    },
+    "sap.platform.cf": {
+        "ui5VersionNumber": "1.120.0"
+    }
+}

@@ -1,0 +1,12 @@
+sap.ui.require.preload({
+	"sap/portfolio/frontend/Component.js": function () {
+		sap.ui.define(["sap/ui/core/UIComponent", "sap/ui/Device", "sap/portfolio/frontend/model/models"], function (e, i, t) { "use strict"; return e.extend("sap.portfolio.frontend.Component", { metadata: { manifest: "json" }, init: function () { e.prototype.init.apply(this, arguments); var router = this.getRouter(); if (router) { router.initialize(); } this.setModel(t.createDeviceModel(), "device") } }) });
+	},
+	"sap/portfolio/frontend/controller/Main.controller.js": function () {
+		sap.ui.define(["sap/ui/core/mvc/Controller", "sap/m/MessageToast"], function (e, t) { "use strict"; return e.extend("sap.portfolio.frontend.controller.Main", { onInit: function () { this.loadProjectStats() }, loadProjectStats: function () { const e = this.getView().getModel(), t = new sap.ui.model.json.JSONModel; t.setData({ stats: { total: 5, completed: 3, active: 2, draft: 0 } }), this.getView().setModel(t, "local") }, onAddProject: function () { t.show("Add Project functionality would be implemented here") }, onProjectPress: function (e) { const i = e.getSource().getBindingContext(), s = i.getProperty("title"); t.show("Selected project: " + s) }, formatStatus: function (e) { switch (e) { case "Completed": return "Success"; case "Active": return "Information"; case "Draft": return "Warning"; default: return "None" } }, formatProficiency: function (e) { switch (e) { case "Expert": return "Success"; case "Advanced": return "Information"; case "Intermediate": return "Warning"; case "Beginner": return "Error"; default: return "None" } } }) });
+	},
+	"sap/portfolio/frontend/manifest.json": '{"_version":"1.58.0","sap.app":{"id":"sap.portfolio.frontend","type":"application","i18n":"i18n/i18n.properties","applicationVersion":{"version":"0.0.1"},"title":"{{appTitle}}","description":"{{appDescription}}"},"sap.ui5":{"dependencies":{"minUI5Version":"1.120.0","libs":{"sap.m":{},"sap.ui.core":{},"sap.f":{}}},"models":{"i18n":{"type":"sap.ui.model.resource.ResourceModel","settings":{"bundleName":"sap.portfolio.frontend.i18n.i18n"}}}}}',
+	"sap/portfolio/frontend/model/models.js": function () {
+		sap.ui.define(["sap/ui/model/json/JSONModel", "sap/ui/Device"], function (e, n) { "use strict"; return { createDeviceModel: function () { var i = new e(n); return i.setDefaultBindingMode("OneWay"), i } } });
+	}
+});

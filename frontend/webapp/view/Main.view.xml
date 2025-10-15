@@ -1,0 +1,138 @@
+<mvc:View
+    controllerName="sap.portfolio.frontend.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f">
+    
+    <f:DynamicPage id="dynamicPageId" headerExpanded="true">
+        <f:title>
+            <f:DynamicPageTitle>
+                <f:heading>
+                    <Title text="{i18n>pageTitle}"/>
+                </f:heading>
+            </f:DynamicPageTitle>
+        </f:title>
+        
+        <f:header>
+            <f:DynamicPageHeader pinnable="true">
+                <VBox class="sapUiMediumMargin">
+                    <Text text="{i18n>subtitle}"/>
+                </VBox>
+            </f:DynamicPageHeader>
+        </f:header>
+        
+        <f:content>
+            <IconTabBar id="iconTabBar" class="sapUiResponsiveMargin" expanded="true">
+                <items>
+                    <IconTabFilter text="{i18n>projectsTab}" key="projects" icon="sap-icon://project">
+                        <content>
+                            <Table id="projectsTable" items="{/Projects}">
+                                <headerToolbar>
+                                    <Toolbar>
+                                        <Title text="Projects"/>
+                                    </Toolbar>
+                                </headerToolbar>
+                                <columns>
+                                    <Column>
+                                        <Text text="{i18n>projectTitle}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>projectTechnology}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>projectStatus}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>projectStartDate}"/>
+                                    </Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{title}"/>
+                                            <Text text="{technology}"/>
+                                            <ObjectStatus text="{status}" state="{path: 'status', formatter: '.formatStatus'}"/>
+                                            <Text text="{path: 'startDate', type: 'sap.ui.model.type.Date', formatOptions: {pattern: 'MMM dd, yyyy'}}"/>
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </content>
+                    </IconTabFilter>
+                    
+                    <IconTabFilter text="{i18n>skillsTab}" key="skills" icon="sap-icon://learning-assistant">
+                        <content>
+                            <Table id="skillsTable" items="{/Skills}">
+                                <headerToolbar>
+                                    <Toolbar>
+                                        <Title text="Skills"/>
+                                    </Toolbar>
+                                </headerToolbar>
+                                <columns>
+                                    <Column>
+                                        <Text text="{i18n>skillName}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>skillCategory}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>skillProficiency}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>skillExperience}"/>
+                                    </Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{name}"/>
+                                            <Text text="{category}"/>
+                                            <ObjectStatus text="{proficiency}" state="{path: 'proficiency', formatter: '.formatProficiency'}"/>
+                                            <Text text="{yearsExperience} years"/>
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </content>
+                    </IconTabFilter>
+                    
+                    <IconTabFilter text="{i18n>experienceTab}" key="experience" icon="sap-icon://employee">
+                        <content>
+                            <Table id="experienceTable" items="{/Experience}">
+                                <headerToolbar>
+                                    <Toolbar>
+                                        <Title text="Professional Experience"/>
+                                    </Toolbar>
+                                </headerToolbar>
+                                <columns>
+                                    <Column>
+                                        <Text text="{i18n>expCompany}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>expPosition}"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="Period"/>
+                                    </Column>
+                                    <Column>
+                                        <Text text="{i18n>expTechnologies}"/>
+                                    </Column>
+                                </columns>
+                                <items>
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{company}"/>
+                                            <Text text="{position}"/>
+                                            <Text text="{path: 'startDate', type: 'sap.ui.model.type.Date', formatOptions: {pattern: 'MMM yyyy'}} - {path: 'endDate', type: 'sap.ui.model.type.Date', formatOptions: {pattern: 'MMM yyyy'}}"/>
+                                            <Text text="{technologies}"/>
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </content>
+                    </IconTabFilter>
+                </items>
+            </IconTabBar>
+        </f:content>
+    </f:DynamicPage>
+</mvc:View>

@@ -1,0 +1,38 @@
+{
+  "name": "sap-portfolio-frontend",
+  "version": "1.0.0",
+  "description": "SAP UI5/Fiori Frontend for Portfolio Project",
+  "main": "index.html",
+  "scripts": {
+    "start": "ui5 serve --open",
+    "start:simple": "ui5 serve --port 8080",
+    "build": "ui5 build",
+    "test": "npm run karma",
+    "karma": "karma start",
+    "deploy": "npm run build"
+  },
+   "ui5": {
+    "dependencies": [
+      "@sap/ux-ui5-tooling",
+      "@sap/ui5-builder-webide-extension"
+    ]
+  },
+  "dependencies": {
+    "@openui5/sap.f": "^1.120.0",
+    "@openui5/sap.m": "^1.120.0",
+    "@openui5/sap.ui.core": "^1.120.0",
+    "@openui5/sap.ui.table": "^1.120.0",
+    "@openui5/themelib_sap_horizon": "^1.120.0"
+  },
+  "devDependencies": {
+    "@ui5/cli": "^3.0.0",
+    "@ui5/fs": "^3.0.0",
+    "@ui5/builder": "^3.0.0",
+    "@sap/ux-ui5-tooling": "^1.12.0",
+    "@sap/ui5-builder-webide-extension": "^1.1.0",
+    "karma": "^6.4.0",
+    "karma-chrome-launcher": "^3.2.0",
+    "karma-ui5": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}

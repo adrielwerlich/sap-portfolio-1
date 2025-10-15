@@ -1,0 +1,4 @@
+ID;company;position;startDate;endDate;current;description;technologies;createdAt;modifiedAt
+550e8400-e29b-41d4-a716-446655440021;SAP SE;Senior SAP Developer;2022-01-01;;true;Lead development of enterprise SAP solutions using modern technologies and best practices;SAP UI5, Fiori, CAP, TypeScript, OData;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z
+550e8400-e29b-41d4-a716-446655440022;Accenture;SAP Consultant;2020-06-01;2021-12-31;false;Implemented SAP S/4HANA solutions for Fortune 500 companies with focus on digital transformation;S/4HANA, Fiori, ABAP, CDS Views;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z
+550e8400-e29b-41d4-a716-446655440023;Tech Solutions Inc.;Junior SAP Developer;2019-01-15;2020-05-30;false;Started SAP development journey focusing on ABAP and basic Fiori development;ABAP, SAP GUI, Basic Fiori;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z

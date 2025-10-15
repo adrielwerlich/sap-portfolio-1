@@ -1,0 +1,17 @@
+specVersion: '3.0'
+metadata:
+  name: sap.portfolio.frontend
+type: application
+framework:
+  name: OpenUI5
+  version: "1.120.0"
+server:
+  customMiddleware:
+  - name: fiori-tools-proxy
+    afterMiddleware: compression
+    configuration:
+      backend:
+      - path: /odata
+        url: http://localhost:3333
+  - name: fiori-tools-appreload
+    afterMiddleware: compression

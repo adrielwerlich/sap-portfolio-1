@@ -1,0 +1,6 @@
+ID;title;description;technology;status;startDate;endDate;createdAt;modifiedAt
+550e8400-e29b-41d4-a716-446655440001;SAP Fiori Launchpad Implementation;Implemented a comprehensive SAP Fiori Launchpad with custom tiles and role-based access control;SAP Fiori, SAPUI5, OData;Completed;2024-01-15;2024-03-20;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z
+550e8400-e29b-41d4-a716-446655440002;CAP Service Development;Developed RESTful services using SAP Cloud Application Programming model with Node.js;SAP CAP, Node.js, SQLite;Active;2024-02-01;;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z
+550e8400-e29b-41d4-a716-446655440003;BTP Integration Suite;Integrated multiple SAP and non-SAP systems using BTP Integration Suite;BTP, CPI, API Management;Planning;2024-04-01;;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z
+550e8400-e29b-41d4-a716-446655440004;TypeScript Migration;Migrated legacy JavaScript codebase to TypeScript for better type safety and development experience;TypeScript, SAPUI5, ESLint;Completed;2023-09-01;2023-11-15;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z
+550e8400-e29b-41d4-a716-446655440005;Fiori Elements Application;Built custom Fiori Elements application with advanced OData V4 annotations;Fiori Elements, OData V4, Annotations;Active;2024-03-15;;2024-10-14T10:00:00.000Z;2024-10-14T10:00:00.000Z
